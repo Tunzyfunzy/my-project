@@ -1,0 +1,113 @@
+@font-face {
+  font-family: 'Calibre Medium';
+  src: url('/src/fonts/SpaceGrotesk-Medium.woff2') format('woff2'),
+       url('/src/fonts/SpaceGrotesk-Medium.woff') format('woff');
+  font-weight: 500;/* Regular */
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Calibre Bold';
+  src: url('/src/fonts/SpaceGrotesk-Bold.woff2') format('woff2'),
+       url('/src/fonts/SpaceGrotesk-Bold.woff') format('woff');
+  font-weight: 700; /* Bold */
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Calibre Semibold';
+  src: url('/src/fonts/SpaceGrotesk-SemiBold.woff2') format('woff2'),
+       url('/src/fonts/SpaceGrotesk-SemiBold.woff') format('woff');
+  font-weight: 600; /* Bold */
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Calibre Regular';
+  src: url('/src/fonts/SpaceGrotesk-Regular.woff2') format('woff2'),
+       url('/src/fonts/SpaceGrotesk-Regular.woff') format('woff');
+  font-weight: 400; /* Bold */
+  font-size: 16px;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Calibre Thin';
+  src: url('/src/fonts/SpaceGrotesk-Thin.woff2') format('woff2'),
+       url('/src/fonts/SpaceGrotesk-Thin.woff') format('woff');
+  font-weight: 300; /* Bold */
+  font-style: normal;
+}
+
+
+@font-face {
+  font-family: 'BeVietnamPro Medium';
+  src: url('/src/fonts/BeVietnamPro-Medium.woff2') format('woff2'),
+       url('/src/fonts/BeVietnamPro-Medium.woff') format('woff');
+  font-weight: 500;/* Regular */
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'BeVietnamPro Bold';
+  src: url('my-project/src/fonts/BeVietnamPro-Bold.woff2') format('woff2'),
+       url('/src/fonts/BeVietnamPro-Bold.woff') format('woff');
+  font-weight: 700; /* Bold */
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'BeVietnamPro Semibold';
+  src: url('/src/fonts/BeVietnamPro-SemiBold.woff2') format('woff2'),
+       url('/src/fonts/BeVietnamPro-SemiBold.woff') format('woff');
+  font-weight: 600; /* Bold */
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'BeVietnamPro Regular';
+  src: url('/src/fonts/BeVietnamPro-Regular.woff2') format('woff2'),
+       url('/src/fonts/BeVietnamPro-Regular.woff') format('woff');
+  font-weight: 400; /* Bold */
+  font-size: 16px;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'CabinCondensed Bold';
+  src: url('/src/fonts/CabinCondensed-Bold.woff2') format('woff2'),
+       url('/src/fonts/CabinCondensed-Bold.woff') format('woff');
+  font-weight: 700; /* Bold */
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'CabinCondensed Semibold';
+  src: url('/src/fonts/CabinCondensed-SemiBold.woff2') format('woff2'),
+       url('/src/fonts/CabinCondensed-SemiBold.woff') format('woff');
+  font-weight: 600; /* Bold */
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'CabinCondensed Regular';
+  src: url('/src/fonts/CabinCondensed-Regular.woff2') format('woff2'),
+       url('/src/fonts/CabinCondensed-Regular.woff') format('woff');
+  font-weight: 400; /* Bold */
+  font-size: 16px;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'CabinCondensed Medium';
+  src: url('/src/fonts/CabinCondensed-Medium.woff2') format('woff2'),
+       url('/src/fonts/CabinCondensed-Medium.woff') format('woff');
+  font-weight: 500;/* Regular */
+  font-style: normal;
+}
+
+video {
+  outline: none !important;
+  border: none !important;
+  box-shadow: none !important;
+}
